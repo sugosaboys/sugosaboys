@@ -1,6 +1,6 @@
 I'm a student that love learning somethings new about Tech & Content Creation
 
-[Instagram](https://instagram.com/emosimanusia) [TikTok](https://tiktok.com/@emosimanusia) 
+[emosimanusia IG](https://instagram.com/emosimanusia) [emosimanusia TikTok](https://tiktok.com/@emosimanusia) 
 
 ---
 ![Profile view counter](https://komarev.com/ghpvc/?username=sugosaboys)   
