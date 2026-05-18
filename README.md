@@ -1,4 +1,4 @@
-I'm a student that love learning somethings new about Tech & Content Creator
+I'm a student that love learning somethings new about Tech & Content Creation
 
 [Instagram](https://instagram.com/emosimanusia) [TikTok](https://tiktok.com/@emosimanusia) 
 
